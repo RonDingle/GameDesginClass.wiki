@@ -5,3 +5,10 @@ By Maurice VanLowe
  
  I have been using Unity for quite some time and I have learned that it takes a lot of practice to master a skill and you can't do it overnight. You can also create 2D and 3D projects on the platform. Unity is a cross-platform game engine created by Unity Technologies in 2005. It was introduced at the Apple Worldwide Developers Conference as MAC OS X Gaming Engine which can be used as a variety of desktop, mobile, console, and virtual reality engines. One of the core strengths of Unity is that it's a well-suited engine. Getting started is easy and cheap, and publishing your game is quick even by yourself or with a small team. Unity also comes with a built-in physics engine and it is very community-based. Also, the scripting tools can be used in multiple languages. Unity is in a tight race with other engines and has fallen behind and hasn't addressed the recent flaws within its system. The versions before Unity 5 were very sluggish when developing. Out of the box, it required a lot of RAM and hard drive storage.
  I will get some extra tutoring with each tool so I can become a better coder and pick up on things quicker because right now I don't really have much experience on their platforms but I look to learning more so I can get better at them and produce games and content.  
+
+
+
+Journal Entry #2
+
+The Next software that I plan to learn is Visual studio, Visual studio is very similar to C++. It has the same textures as C++ and functions very similar to it as well.
+
