@@ -24,3 +24,27 @@ Right now I'm learning about the software GIMP. It is very similar to photoshop 
 The flaws within Gimp are that The UI could be revamped to reflect more modern UI trends (for example, material design look)The Export menu could be made more intuitive and allow to easily choose file extension, quality, etc. And it Would be great if GIMP natively supported digital negative files (RAW). Sometimes what happens is that due to some problems a workaround method is implemented so copying or adjusting to a layer before can take a good amount of time. This should be improved. Cropping is a bit difficult on this platform, especially due to the software becomes difficult to use. There are also limitations to the number of layers that can be used. Cropping is also a bit difficult to use. And a lack of customer support, since it's open-source software. If gimp can fix these issues I think it can overtake photoshop. Despite Gimp's limitations
 
 Now the next thing I need to know how to do is to learn how to design levels so I can give my character some space to roam around and give my game some structure. I want to spend more time doing this so can get a taste of what good level design is and how to improve on it. The first step of building a new Unity world is to picture it in your head or just draw it out on a piece of paper. The next step is to make a scene in the Game Editor and take things from the Asset Store and Import them into the game window. After that, I have to make the game interactive and fun to the point that the game becomes addictive. But in the end, I still have to keep building and building it to make it complete.
+
+
+Journal Entry #04
+
+The most recent software I learned about is Virtual Reality. 
+-Virtual Reality is used to trick someone's brain into thinking and believing something is real, even when it isn’t.
+-There are many definitions of virtual reality that are interactive with the user and are mainly designed to bring sights and sounds to us in a way that is totally immersive.
+-People define Vitrual reality form 3D movies, 360-degree video and other similar “look but don’t touch” media.
+-There are plenty of computer generated VR it is not interactive at all, but people still consider it to be VR.  
+-While 360-degree video might not be computer generated, it’s functionally no different to a pre-planned non-interactive CG VR experience.
+
+What I learned On Unity this was..
+-How to get characters moveing from right to left
+-How to get enmeys or CPU to move on their own 
+-Making things visable and invisable
+-How to add game sprite backgrounds
+-Adding controls to your characters.
+
+What I need to improve on
+-Making coding commands in Visual Stuidio 
+-
+-
+  
+     
