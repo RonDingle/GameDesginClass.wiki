@@ -31,20 +31,21 @@ Journal Entry #04
 The most recent software I learned about is Virtual Reality. 
 -Virtual Reality is used to trick someone's brain into thinking and believing something is real, even when it isn’t.
 -There are many definitions of virtual reality that are interactive with the user and are mainly designed to bring sights and sounds to us in a way that is totally immersive.
--People define Vitrual reality form 3D movies, 360-degree video and other similar “look but don’t touch” media.
--There are plenty of computer generated VR it is not interactive at all, but people still consider it to be VR.  
--While 360-degree video might not be computer generated, it’s functionally no different to a pre-planned non-interactive CG VR experience.
+-People define Virtual reality from 3D movies, 360-degree video, and other similar “look but don’t touch” media.
+-There is plenty of computer-generated VR it is not interactive at all, but people still consider it to be VR.  
+-While the 360-degree video might not be computer generated, it’s functionally no different to a pre-planned non-interactive CG VR experience.
 
-What I learned On Unity this was..
--How to get characters moveing from right to left
--How to get enmeys or CPU to move on their own 
--Making things visable and invisable
+What I learned About Unity was...
+-How to get characters moving from right to left
+-How to get enemies or CPU to move on their own 
+-Making things visible and invisible
 -How to add game sprite backgrounds
 -Adding controls to your characters.
 
 What I need to improve on
--Making coding commands in Visual Stuidio 
--
--
+-Making coding commands in Visual Studio 
+-How to add RPG elements to games
+-How to add a menu to my game
+-how to add save states to my game
   
      
