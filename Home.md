@@ -47,5 +47,10 @@ What I need to improve on
 -How to add RPG elements to games
 -How to add a menu to my game
 -how to add save states to my game
+
+
+Journal 5:
+
+  I have learned how to bring in sprite images into my games and have my characters move around them even though I have had a little trouble getting some of them to move without them flickering around. I also found some new tips and tricks in Visual studio that helped me out a ton when I made the buttons for the characters. I also found out how to export the images after I download them. I also found out that you can also check your code in the Unity sidebar as your game is running. You don't have to flip back to Visual Studio over and over again to see if the code is running properly. I also learned how to set the appearance of a sprite in unity. All I have to do if I want to make a sprite disappear all I have to do is click on the check mark on the right of the screen where the Inspector is, and the character will not appear in the game. If I want to make a sprite/character stick to the ground of the image           
   
      
