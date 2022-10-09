@@ -33,7 +33,7 @@ The most recent software I learned about is Virtual Reality.
 -There are many definitions of virtual reality that are interactive with the user and are mainly designed to bring sights and sounds to us in a way that is totally immersive.
 -People define Virtual reality from 3D movies, 360-degree video, and other similar “look but don’t touch” media.
 -There is plenty of computer-generated VR it is not interactive at all, but people still consider it to be VR.  
--While the 360-degree video might not be computer generated, it’s functionally no different to a pre-planned non-interactive CG VR experience.
+-While the 360-degree video might not be computer generated, it’s functionally no different from a pre-planned non-interactive CG VR experience.
 
 What I learned About Unity was...
 -How to get characters moving from right to left
@@ -55,5 +55,5 @@ Journal 5:
   The cons with Game Art 2D is that you will have to buy some of the skins and texture packs. Sometimes it takes a while for the images that you downloaded to export to a Unity file.      
   
  I have learned how to bring in sprite images into my games and have my characters move around them even though I have had a little trouble getting some of them to move without them flickering around. I also found some new tips and tricks in Visual studio that helped me out a ton when I made the buttons for the characters. I also found out how to export the images after I download them. I also found out that you can also check your code in the Unity sidebar as your game is running. You don't have to flip back to Visual Studio over and over again to see if the code is running properly. I also learned how to set the appearance of a sprite in unity. All I have to do if I want to make a sprite disappear all I have to do is click on the check mark on the right of the screen where the Inspector is, and the character will not appear in the game. If I want to make a sprite/character stick to the ground of the image what I need to do about that is Go to the inspector and then go to click the one and change it to a zero.          
-  What I need to learn now in Unity is how to put music into my games. I need to do this because my game will be very stale and lifeless if I don't. i should also consider adding a title screen to the game as well so it can look more professional. I must learn these skills in order to make myself better and game desgin.
+  What I need to learn now in Unity is how to put music into my games. I need to do this because my game will be very stale and lifeless if I don't. i should also consider adding a title screen to the game as well so it can look more professional. I must learn these skills in order to make myself better game desgin.
      
