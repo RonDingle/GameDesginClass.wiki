@@ -55,5 +55,18 @@ Journal 5:
   The cons with Game Art 2D is that you will have to buy some of the skins and texture packs. Sometimes it takes a while for the images that you downloaded to export to a Unity file.      
   
  I have learned how to bring in sprite images into my games and have my characters move around them even though I have had a little trouble getting some of them to move without them flickering around. I also found some new tips and tricks in Visual studio that helped me out a ton when I made the buttons for the characters. I also found out how to export the images after I download them. I also found out that you can also check your code in the Unity sidebar as your game is running. You don't have to flip back to Visual Studio over and over again to see if the code is running properly. I also learned how to set the appearance of a sprite in unity. All I have to do if I want to make a sprite disappear all I have to do is click on the check mark on the right of the screen where the Inspector is, and the character will not appear in the game. If I want to make a sprite/character stick to the ground of the image what I need to do about that is Go to the inspector and then go to click the one and change it to a zero.          
-  What I need to learn now in Unity is how to put music into my games. I need to do this because my game will be very stale and lifeless if I don't. i should also consider adding a title screen to the game as well so it can look more professional. I must learn these skills in order to make myself better game desgin.
-     
+  What I need to learn now in Unity is how to put music into my games. I need to do this because my game will be very stale and lifeless if I don't. i should also consider adding a title screen to the game as well so it can look more professional. I must learn these skills in order to make myself a better game designer.
+
+Journal Entry 6 
+     I've been doing a lot of research on the programming software Alice which is a good start for beginners who are getting into coding for the first time. Alice is an object-based educational programming language with an integrated development environment. Alice uses a drag-and-drop environment to create computer animations using 3D models. The software was developed first at the University of Virginia in 1994, then at Carnegie Mellon, by a research group led by Randy Pausch. The software was originally created on Java and it is intended to be open-source for all users. 
+   The purpose of Alice is:
+
+-Alice is designed solely to teach programming theory without the complex semantics of production languages such as [C++] Users can place objects from Alice's gallery into the virtual world that they have imagined, and then they can program by dragging and dropping tiles that represent logical structures. Additionally, the user can manipulate Alice's camera and lighting to make further enhancements. Alice can be used for 3D user interfaces.
+
+-Alice is conjoined with its IDE. There is no syntax to remember. However, it supports the full [object-based programming], model of programming
+
+-Alice is designed to appeal to specific subpopulations not normally exposed to computer programming, such as students of middle school age, by encouraging storytelling. Alice is also used at many colleges and universities in Introduction to Programming courses.
+
+-Alice can be used with Netbeans to convert the Alice file into Java
+
+ The pros of Alice are that it is a very useful tool for teaching object-oriented programming as it provides good visualization of objects, thus making it easy for students to see and understand object-oriented concepts. There are many capabilities offered by Alice and impressive results. The cons of Alice are that there are no collisions, No conversion to exe. for standalone use, it's hard to use your own objects, and most must use built-in Very laggy compared to other languages, can't handle big games, and a Somewhat glitchy copy/paste system.  
