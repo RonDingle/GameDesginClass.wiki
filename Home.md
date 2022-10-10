@@ -58,7 +58,9 @@ Journal 5:
   What I need to learn now in Unity is how to put music into my games. I need to do this because my game will be very stale and lifeless if I don't. i should also consider adding a title screen to the game as well so it can look more professional. I must learn these skills in order to make myself a better game designer.
 
 Journal Entry 6 
-     I've been doing a lot of research on the programming software Alice which is a good start for beginners who are getting into coding for the first time. Alice is an object-based educational programming language with an integrated development environment. Alice uses a drag-and-drop environment to create computer animations using 3D models. The software was developed first at the University of Virginia in 1994, then at Carnegie Mellon, by a research group led by Randy Pausch. The software was originally created on Java and it is intended to be open-source for all users. 
+    
+
+ I've been doing a lot of research on the programming software Alice which is a good start for beginners who are getting into coding for the first time. Alice is an object-based educational programming language with an integrated development environment. Alice uses a drag-and-drop environment to create computer animations using 3D models. The software was developed first at the University of Virginia in 1994, then at Carnegie Mellon, by a research group led by Randy Pausch. The software was originally created on Java and it is intended to be open-source for all users. 
    The purpose of Alice is:
 
 -Alice is designed solely to teach programming theory without the complex semantics of production languages such as [C++] Users can place objects from Alice's gallery into the virtual world that they have imagined, and then they can program by dragging and dropping tiles that represent logical structures. Additionally, the user can manipulate Alice's camera and lighting to make further enhancements. Alice can be used for 3D user interfaces.
