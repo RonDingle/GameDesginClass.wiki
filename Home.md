@@ -98,4 +98,28 @@ Source: Wikipedia.
 Source: Data Flair. C++ is a very difficult language to learn and understand, especially for beginners. It might take a really long time for people like that to get the hang of C++. C++ lacks a garbage collector, so unnecessary data is not filtered out and can take up a lot of space. The object orientation systems are considered quite basic in comparison to other languages.
 
 
-    In unity, I am still working on my game and the current thing that I'm working on is my levels in the game. I have a good system going on with the bullets that the main character fires but now I also need to make the bad guy do more damage to the player as they progress through the game. But the good news is that I was finally able to implement music into my game. While I might not have a full understanding of how to repeat this task, I can still re-watch tutorial videos on how to do so. Lastly, I need to make the player jump properly within the boundaries to make it look realistic and cool for my game and I also need to add a final boss as well. If I can do these things, then I will be in good shape come thanksgiving break.                      
+    In unity, I am still working on my game and the current thing that I'm working on is my levels in the game. I have a good system going on with the bullets that the main character fires but now I also need to make the bad guy do more damage to the player as they progress through the game. But the good news is that I was finally able to implement music into my game. While I might not have a full understanding of how to repeat this task, I can still re-watch tutorial videos on how to do so. Lastly, I need to make the player jump properly within the boundaries to make it look realistic and cool for my game and I also need to add a final boss as well. If I can do these things, then I will be in good shape come thanksgiving break.
+
+
+
+Journal Entry 10
+
+     I found a coding software called Notepad. It's source code editor for use with Microsoft Windows. It supports tabbed editing, which allows working with multiple open files in a single window. The product's name comes from the C postfix increment operator. Notepad++ is distributed as free software. It was created by Don Ho on November 24th 2003 and its available in 90 different languages. This software was developed in C++ and the fist launch was very easy because it only had a limited number of functions in it. Using the pure win32 API, the Notepad++ has an amazing execution speed, which is great for the modern gen machines. Thanks to code compilation spans over a matter of few seconds. This helps programmers to get things done right away. This application is only compatible with the Windows platform at the moment. It uses a GPL license to work. If you are a Mac fan, don’t worry. We have a couple of code editors appended down the list. Just keep glossing over it. Here are some of the other key features:
+
+   -Auto-completion: Word completion, Function completion
+   -User-defined Syntax highlighting and folding
+   -Multi-view and Multi-Language support
+   -Support syntax highlighting for languages like PHP, JavaScript, HTML, and CSS
+   -Macro recording and playback
+   -Entirely customizable GUI
+   -Autosave
+   -Guided indentation
+   -Macros
+   -Split-screen editing and synchronized scrolling
+
+Source: Netmask Manager
+
+   Pros of Notepad++ are that it has multiple packets, syntax highlight, and must importantly it is open source to everyone who uses it. Notepad++ is a great stepping stone to allow you to progress into the wonderful world of syntax highlighted coding. It is also Great for use on your desktop or server as a replacement to notepad or as a basic code editor. I love the compare plug-in that helps you detect differences between two files. It can also be used in simplicity of user interface and very clean coding environment. It has Zen coding option for HTML and CSS coding and which helps to code faster. it its very good for web development.
+   
+
+   The cons of Notepad++ are that it does not have integration with other third party and Microsoft apps. There are no features to support advanced functions for editing and does not have automatic cloud storage. The application struggles most of the time to open a larger document file. It also don't come with Windows by default.   
