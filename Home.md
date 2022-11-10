@@ -124,4 +124,16 @@ Source: Netmask Manager
 
    The cons of Notepad++ are that it does not have integration with other third-party and Microsoft apps. There are no features to support advanced functions for editing and does not have automatic cloud storage. The application struggles most of the time to open a larger document file. It also doesn't come with Windows by default. It also only has enough QoL features without any expanded scope. Hopefully, these issues can be fixed soon because this is a promising app.     
 
-  Meanwhile, in Unity, I am currently fixing the levels in my game and I have looked up a lot of guides on youtube and Reddit on how to do so for the past couple of days. I also have been experimenting with adding extra sprites to my games and trying to change the backgrounds in my games so they don't turn up empty when I beat the first boss. But other than that I think I'm making good progress in my game so far.    
+  Meanwhile, in Unity, I am currently fixing the levels in my game and I have looked up a lot of guides on YouTube and Reddit on how to do so for the past couple of days. I also have been experimenting with adding extra sprites to my games and trying to change the backgrounds in my games so they don't turn up empty when I beat the first boss. But other than that I think I'm making good progress in my game so far.
+
+
+
+Journal 11  
+
+
+   I came across this software called UltraEdit. UnltraEdit is the the most flexible, powerful, and secure text editor out there. It also provides code-aware and context-aware auto-complete suggestions. See class members, function tips, and more for most modern programming languages...and configure as much or as little to suit your needs. UltraEdit features the most powerful and intuitive multi-caret editing and multi-selection capabilites in the business. Once your cursors or selections are where you want them to be, you can copy, cut, paste, select and delete just the same as you normally would. The search is going to be very easy because UltraEdit can find it in an instant. With the power to search with regular expressions, search across files, find a needle in a 4GB haystack, or just quickly find a word you're looking for, this isn't search. This is omniscience. Source: UltraEdit 
+
+ 
+   The pros of UltraEdit are that there are some very powerful tools to work with. It also comes with robust bookmarking, project support, smart templates - automatic intelligent code completion. It's Powerful XML handling: XML tree view, reformatting, validation, etc. it contains beautify and reformat source code and print functionality. 
+
+The cons of Unity are    
