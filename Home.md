@@ -140,4 +140,14 @@ Journal 11
 
   I've decided to take a step back and re-learn some of the things in unity like adding music to my game and getting my sprites to move on their own without any help from my tutor. I have been experimenting with some of the basics for the past 3 days with a sandbox project that I built months ago. I plan to do more experimenting in the future.           
 
+
+Journal Entry 12
+
+
+  I was doing some poking around on the internet and I a came across coding software called Brackets. Brackets is a lightweight, yet powerful, modern text editor. We blend visual tools into the editor so you get the right amount of help when you want it without getting in the way of your creative process. It is free and open-source software licensed under the MIT License, and is currently maintained on GitHub by open-source developers. It is written in JavaScript, HTML and CSS. Soruce: Wikipeida
     
+
+   The pros of Brackests are that it is easy to edit code directly. It has Color-code code snippets for an easy overview. Clean interface for distraction-free editing. Most importantly it has Lightweight application with fast loading speeds and it saves edit time and allows the user to optimids work overflow. Brackets can be considered as the barebones version of a more complex piece of software like Dreamweaver. We selected Brackets due to the simplicity of the UI and the ease of use. In our case we do not need all the additional tools and gadgets that other, more complex software packages offer. We need something that's quick, easy, uncluttered and focuses specifically on our needs, which are seeing code and editing code. In this case no frills and complex UIs are required. Soruce: TrustRadius.
+
+
+ The cons of Brackes are Brackets is still in early development stages. Ocassionally you might run into the odd bug once in awhile. Addons at some point require direct assignment to work correctly. Unfortunately, Adobe has ended its support for Brackets as of this year. This leaves the application and its future somewhat up-in-the-air and that worries me because it really is powerful on its own but the concern that it may suddenly lose support entirely if the community moves on to other projects is very worrisome. Source: G2
