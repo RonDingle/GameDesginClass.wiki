@@ -164,4 +164,9 @@ Journal Entry 13
    The pros of "GO" are According to C enthusiastic, Golang is the upcoming update. The programming language includes all the functionalities of C but none of the drawbacks. Features such as latency-free garbage collection and a straightforward file structure make it more unique. The GoLang programming language is considered one of the most simple languages. The syntax is pretty straightforward to understand. Programmers with prior knowledge or no knowledge can quickly learn the fundamentals because its core is similar to that of C/C++. Source: https://www.mobulous.com/blog/golang-a-complete-details-of-all-the-pros-and-cons-in-programming/
 
 
-   Back on Unity, I am stll working on the kinks of my game and Im also experenting with Unity at the same time. People say that it takes awlhie to get some baiac things and they arent right. Other than that, I am nearing the end of my first real project.  
+   Back on Unity, I am still working on the kinks of my game and I'm also experimenting with Unity at the same time. People say that it takes a while to get some basic things and they aren't right. Other than that, I am nearing the end of my first real project.  
+
+
+Journal 13
+
+I came across this coding software called 
