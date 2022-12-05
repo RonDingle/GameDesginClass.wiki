@@ -169,4 +169,10 @@ Journal Entry 13
 
 Journal 13
 
-I came across this coding software called 
+  I came across this coding software called R, R is heavily used in statistical analytics and machine learning applications. The language is extensible and runs on many operating systems. Many large companies have adopted R in order to analyze their massive data sets, so programmers who know R are in great demand. The average salary for R is $93,000. R was designed by Created by statisticians Ross Ihaka and Robert Gentleman and is used to mine data and bioinformatics. 
+  
+ 
+  The pros of R are that it is an open-source programming language. This means that anyone can work with R without any need for a license or a fee. Furthermore, you can contribute towards the development of R by customizing its packages, developing new ones, and resolving issues. R provides exemplary support for data wrangling. Packages like dplyr, readr are capable of transforming messy data into a structured form. R has a vast array of packages. With over 10,000 packages in the [CRAN](https://cran.r-project.org/) repository, the number is constantly growing. These packages appeal to all areas of industry. Sorce: https://data-flair.training/blogs/pros-and-cons-of-r-programming-language/
+   
+  
+   The cons of R is that it  shares its origin with a much older programming language “S”. This means that it’s base package does not have support for dynamic or 3D graphics. With common packages of R like Ggplot2 and Plotly, it is possible to create dynamic, 3D as well as animated graphics. In R, the physical memory stores the objects. This is in contrast to other languages like Python. Furthermore, R utilizes more memory as compared with Python. Also, R requires the entire data in one single place, that is, in the memory. Therefore, it is not an ideal option when dealing with Big Data. However, with data management packages and integration with Hadoop possible, this is easily covered. Source:https://data-flair.training/blogs/pros-and-cons-of-r-programming-language/  
