@@ -181,4 +181,10 @@ Journal 13
 
 Journal 14
 
-The last coding software that I found now is called Atom and it is mainly used for cross-platform editing it manages packages. It is also free to use and install.     
+   The last coding software that I found now is called Atom and it is mainly used for cross-platform editing it manages packages. It is also free to use and install. It is also an open-source text and source code editor for macOS, Linux, and Microsoft Windows with support for plug-ins written in JavaScript, and embedded Git Control. Developed by GitHub, Atom is a desktop application built using web technologies. Atom can allow packages can be used to install third-party packages and themes to customize the looks of the editor. Atom was released in 2015 and the devs called it a "hackable text editor for the 21st Century" due to it being fully customizable in multiple programming languages.  Source: Wikipedia   
+
+     The pros of Atom are Smart autocompletion is one of the most notable features of this text editor. With this feature, developers can write codes faster and save more typing time. The autocomplete functionality allows users to view and insert probable completions in the text editor through the use of Tab or Enter. Atom comes with 8 syntax and 4 UI themes pre-installed in the system. The themes are both in light and dark colors. If you do not like the pre-installed themes, Atom also allows you to create and install your own theme or get one from the Atom community. Source: Compare Camp https://comparecamp.com/atom-review-pricing-pros-cons-features/
+
+    The cons of Atom are that it's not a native application. As such performance is subpar and the lag is especially noticeable on larger projects. It also opens a surprising amount of sub-processes and leaks a considerable amount of memory. As Atom is still relatively new, it's missing nice little touches that other text editors have implemented over the years. From simple ease-of-use items like middle-mouse button multi-cursor select to the ways pasted information from a spreadsheet is interpreted in multi-select situations. Source: Slant https://www.slant.co/options/48/~atom-review
+
+     Back in unity I have finally finished my project and turned it in to the professor on time. After watching all of those videos and listening to the tutor I finally have a functioning game.  
