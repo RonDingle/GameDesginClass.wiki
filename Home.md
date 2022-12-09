@@ -177,4 +177,8 @@ Journal 13
   
    The cons of R is that it shares its origin with a much older programming language “S”. This means that its base package does not have support for dynamic or 3D graphics. With common packages of R like Ggplot2 and Plotly, it is possible to create dynamic, 3D as well as animated graphics. In R, the physical memory stores the objects. This is in contrast to other languages like Python. Furthermore, R utilizes more memory as compared with Python. Also, R requires the entire data in one single place, that is, in the memory. Therefore, it is not an ideal option when dealing with Big Data. However, with data management packages and integration with Hadoop possible, this is easily covered. Source:https://data-flair.training/blogs/pros-and-cons-of-r-programming-language/  
 
- With regards to Unity, I am almost done with my project and I'm making the final touches to my game by adding a congrats screen to my game. Now all I have to do is make the final boss big and strong and I'm straight.     
+ With regards to Unity, I am almost done with my project and I'm making the final touches to my game by adding a congrats screen to my game. Now all I have to do is make the final boss big and strong and I'm straight. 
+
+Journal 14
+
+The last coding software that I found now is called Atom and it is mainly used for cross-platform editing it manages packages. It is also free to use and install.     
